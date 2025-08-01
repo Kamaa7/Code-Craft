@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="./favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+    <link rel="manifest" href="./site.webmanifest">
+    <title>Cloud Solutions - Your Trusted IT Partner</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body class="min-h-screen bg-white">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 bg-white/95 backdrop-blur-sm shadow-lg z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-2">
+                    <i data-lucide="cloud" class="w-8 h-8 text-blue-600"></i>
+                    <span class="text-xl font-bold text-gray-900">Cloud Solutions</span>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="nav-link text-sm font-medium transition-colors hover:text-blue-600 text-blue-600">Home</a>
+                    <a href="#about" class="nav-link text-sm font-medium transition-colors hover:text-blue-600 text-gray-700">About</a>
+                    <a href="#services" class="nav-link text-sm font-medium transition-colors hover:text-blue-600 text-gray-700">Services</a>
+                    <a href="#pricing" class="nav-link text-sm font-medium transition-colors hover:text-blue-600 text-gray-700">Pricing</a>
+                    <a href="#portfolio" class="nav-link text-sm font-medium transition-colors hover:text-blue-600 text-gray-700">Portfolio</a>
+                    <a href="#contact" class="nav-link text-sm font-medium transition-colors hover:text-blue-600 text-gray-700">Contact</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden p-2 rounded-md text-gray-700 hover:text-blue-600">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <div id="mobile-menu" class="md:hidden bg-white border-t hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#home" class="mobile-nav-link block px-3 py-2 text-base font-medium transition-colors hover:text-blue-600 text-blue-600">Home</a>
+                <a href="#about" class="mobile-nav-link block px-3 py-2 text-base font-medium transition-colors hover:text-blue-600 text-gray-700">About</a>
+                <a href="#services" class="mobile-nav-link block px-3 py-2 text-base font-medium transition-colors hover:text-blue-600 text-gray-700">Services</a>
+                <a href="#pricing" class="mobile-nav-link block px-3 py-2 text-base font-medium transition-colors hover:text-blue-600 text-gray-700">Pricing</a>
+                <a href="#portfolio" class="mobile-nav-link block px-3 py-2 text-base font-medium transition-colors hover:text-blue-600 text-gray-700">Portfolio</a>
+                <a href="#contact" class="mobile-nav-link block px-3 py-2 text-base font-medium transition-colors hover:text-blue-600 text-gray-700">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-16 bg-gradient-to-br from-blue-50 to-orange-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
+                    Your Trusted
+                    <span class="text-blue-600"> IT Partner</span>
+                </h1>
+                <p class="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
+                    We provide comprehensive cloud solutions and IT services to help your business thrive in the digital age. 
+                    From cybersecurity to cloud infrastructure, we've got you covered.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#contact" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-lg font-semibold transition-colors flex items-center justify-center gap-2">
+                        Get Started <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                    <a href="#services" class="border-2 border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white px-8 py-3 rounded-lg font-semibold transition-colors">
+                        Our Services
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">About Cloud Solutions</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    With over a decade of experience, we're passionate about helping businesses leverage technology to achieve their goals.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Why Choose Us?</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-3">
+                            <i data-lucide="check-circle" class="w-6 h-6 text-green-500 mt-1 flex-shrink-0"></i>
+                            <div>
+                                <h4 class="font-semibold text-gray-900">Expert Team</h4>
+                                <p class="text-gray-600">Certified professionals with extensive industry experience</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <i data-lucide="check-circle" class="w-6 h-6 text-green-500 mt-1 flex-shrink-0"></i>
+                            <div>
+                                <h4 class="font-semibold text-gray-900">24/7 Support</h4>
+                                <p class="text-gray-600">Round-the-clock assistance whenever you need it</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <i data-lucide="check-circle" class="w-6 h-6 text-green-500 mt-1 flex-shrink-0"></i>
+                            <div>
+                                <h4 class="font-semibold text-gray-900">Scalable Solutions</h4>
+                                <p class="text-gray-600">Services that grow with your business</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <i data-lucide="check-circle" class="w-6 h-6 text-green-500 mt-1 flex-shrink-0"></i>
+                            <div>
+                                <h4 class="font-semibold text-gray-900">Proven Results</h4>
+                                <p class="text-gray-600">Track record of successful implementations</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="bg-blue-50 p-6 rounded-lg text-center">
+                        <i data-lucide="users" class="w-12 h-12 text-blue-600 mx-auto mb-3"></i>
+                        <h4 class="text-2xl font-bold text-gray-900">500+</h4>
+                        <p class="text-gray-600">Happy Clients</p>
+                    </div>
+                    <div class="bg-orange-50 p-6 rounded-lg text-center">
+                        <i data-lucide="award" class="w-12 h-12 text-orange-600 mx-auto mb-3"></i>
+                        <h4 class="text-2xl font-bold text-gray-900">99.9%</h4>
+                        <p class="text-gray-600">Uptime SLA</p>
+                    </div>
+                    <div class="bg-green-50 p-6 rounded-lg text-center">
+                        <i data-lucide="clock" class="w-12 h-12 text-green-600 mx-auto mb-3"></i>
+                        <h4 class="text-2xl font-bold text-gray-900">10+</h4>
+                        <p class="text-gray-600">Years Experience</p>
+                    </div>
+                    <div class="bg-purple-50 p-6 rounded-lg text-center">
+                        <i data-lucide="shield" class="w-12 h-12 text-purple-600 mx-auto mb-3"></i>
+                        <h4 class="text-2xl font-bold text-gray-900">100%</h4>
+                        <p class="text-gray-600">Security Focused</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Our Services</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Comprehensive IT solutions designed to meet your unique business needs
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow p-6">
+                    <div class="text-blue-600 mb-4">
+                        <i data-lucide="shield" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Cybersecurity Solutions</h3>
+                    <p class="text-gray-600 mb-4">Protect your business with comprehensive security measures and threat monitoring.</p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center gap-2 text-sm text-gray-600">
+                            <i data-lucide="check-circle" class="w-4 h-4 text-green-500"></i>
+                            24/7 Monitoring
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-gray-600">
+                            <i data-lucide="check-circle" class="w-4 h-4 text-green-500"></i>
+                            Threat Detection
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-gray-600">
+                            <i data-lucide="check-circle" class="w-4 h-4 text-green-500"></i>
+                            Data Protection
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow p-6">
+                    <div class="text-blue-600 mb-4">
+                        <i data-lucide="server" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Cloud Infrastructure</h3>
+                    <p class="text-gray-600 mb-4">Scalable cloud solutions tailored to your business needs and growth.</p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center gap-2 text-sm text-gray-600">
+                            <i data-lucide="check-circle" class="w-4 h-4 text-green-500"></i>
+                            AWS/Azure Setup
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-gray-600">
+                            <i data-lucide="check-circle" class="w-4 h-4 text-green-500"></i>
+                            Migration Services
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-gray-600">
+                            <i data-lucide="check-circle" class="w-4 h-4 text-green-500"></i>
+                            Performance Optimization
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow p-6">
+                    <div class="text-blue-600 mb-4">
+                        <i data-lucide="monitor" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">IT Support & Maintenance</h3>
+                    <p class="text-gray-600 mb-4">Reliable technical support to keep your systems running smoothly.</p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center gap-2 text-sm text-gray-600">
+                            <i data-lucide="check-circle" class="w-4 h-4 text-green-500"></i>
+                            Remote Support
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-gray-600">
+                            <i data-lucide="check-circle" class="w-4 h-4 text-green-500"></i>
+                            System Updates
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-gray-600">
+                            <i data-lucide="check-circle" class="w-4 h-4 text-green-500"></i>
+                            Hardware Maintenance
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow p-6">
+                    <div class="text-blue-600 mb-4">
+                        <i data-lucide="database" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Data Management</h3>
+                    <p class="text-gray-600 mb-4">Secure data storage, backup solutions, and disaster recovery planning.</p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center gap-2 text-sm text-gray-600">
+                            <i data-lucide="check-circle" class="w-4 h-4 text-green-500"></i>
+                            Automated Backups
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-gray-600">
+                            <i data-lucide="check-circle" class="w-4 h-4 text-green-500"></i>
+                            Disaster Recovery
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-gray-600">
+                            <i data-lucide="check-circle" class="w-4 h-4 text-green-500"></i>
+                            Data Analytics
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow p-6">
+                    <div class="text-blue-600 mb-4">
+                        <i data-lucide="smartphone" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Mobile Solutions</h3>
+                    <p class="text-gray-600 mb-4">Custom mobile applications and mobile device management.</p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center gap-2 text-sm text-gray-600">
+                            <i data-lucide="check-circle" class="w-4 h-4 text-green-500"></i>
+                            App Development
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-gray-600">
+                            <i data-lucide="check-circle" class="w-4 h-4 text-green-500"></i>
+                            Device Management
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-gray-600">
+                            <i data-lucide="check-circle" class="w-4 h-4 text-green-500"></i>
+                            Security Policies
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow p-6">
+                    <div class="text-blue-600 mb-4">
+                        <i data-lucide="wifi" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Network Solutions</h3>
+                    <p class="text-gray-600 mb-4">Robust network infrastructure design and implementation.</p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center gap-2 text-sm text-gray-600">
+                            <i data-lucide="check-circle" class="w-4 h-4 text-green-500"></i>
+                            Network Design
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-gray-600">
+                            <i data-lucide="check-circle" class="w-4 h-4 text-green-500"></i>
+                            WiFi Solutions
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-gray-600">
+                            <i data-lucide="check-circle" class="w-4 h-4 text-green-500"></i>
+                            Performance Monitoring
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+<section id="pricing" class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Flexible Pricing Plans</h2>
+      <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+        Choose the perfect plan for your business needs. All plans include our commitment to excellence.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-white border-2 border-gray-200 rounded-lg p-8">
+        <div class="text-center">
+          <h3 class="text-2xl font-bold mb-2 text-gray-900">Starter</h3>
+          <div class="mb-4">
+            <span class="text-4xl font-bold text-gray-900">$299</span>
+            <span class="text-sm text-gray-600">/month</span>
+          </div>
+          <p class="mb-6 text-gray-600">Perfect for small businesses just getting started</p>
+        </div>
+
+        <ul class="space-y-3 mb-8">
+          <li class="flex items-center gap-3">
+            <i data-lucide="check-circle" class="w-5 h-5 text-green-500"></i>
+            <span class="text-sm text-gray-700">Basic IT Support</span>
+          </li>
+          <li class="flex items-center gap-3">
+            <i data-lucide="check-circle" class="w-5 h-5 text-green-500"></i>
+            <span class="text-sm text-gray-700">Email Setup</span>
+          </li>
+          <li class="flex items-center gap-3">
+            <i data-lucide="check-circle" class="w-5 h-5 text-green-500"></i>
+            <span class="text-sm text-gray-700">Antivirus Protection</span>
+          </li>
+          <li class="flex items-center gap-3">
+            <i data-lucide="check-circle" class="w-5 h-5 text-green-500"></i>
+            <span class="text-sm text-gray-700">Monthly System Updates</span>
+          </li>
+          <li class="flex items-center gap-3">
+            <i data-lucide="check-circle" class="w-5 h-5 text-green-500"></i>
+            <span class="text-sm text-gray-700">Phone Support</span>
+          </li>
+        </ul>
+
+        <a href="#contact" class="w-full block text-center py-3 rounded-lg font-semibold transition-colors bg-blue-600 text-white hover:bg-blue-700">
+          Get Started
+        </a>
+      </div>
+
+      <div class="bg-blue-600 text-white shadow-xl transform scale-105 rounded-lg p-8">
+        <div class="text-center">
+          <h3 class="text-2xl font-bold mb-2 text-white">Professional</h3>
+          <div class="mb-4">
+            <span class="text-4xl font-bold text-white">$699</span>
+            <span class="text-sm text-blue-100">/month</span>
+          </div>
+          <p class="mb-6 text-blue-100">Ideal for growing businesses with advanced needs</p>
+        </div>
+
+        <ul class="space-y-3 mb-8">
+          <li class="flex items-center gap-3">
+            <i data-lucide="check-circle" class="w-5 h-5 text-blue-200"></i>
+            <span class="text-sm text-white">Everything in Starter</span>
+          </li>
+          <li class="flex items-center gap-3">
+            <i data-lucide="check-circle" class="w-5 h-5 text-blue-200"></i>
+            <span class="text-sm text-white">Cloud Storage Setup</span>
+          </li>
+          <li class="flex items-center gap-3">
+            <i data-lucide="check-circle" class="w-5 h-5 text-blue-200"></i>
+            <span class="text-sm text-white">Network Monitoring</span>
+          </li>
+          <li class="flex items-center gap-3">
+            <i data-lucide="check-circle" class="w-5 h-5 text-blue-200"></i>
+            <span class="text-sm text-white">Priority Support</span>
+          </li>
+          <li class="flex items-center gap-3">
+            <i data-lucide="check-circle" class="w-5 h-5 text-blue-200"></i>
+            <span class="text-sm text-white">Quarterly Security Audits</span>
+          </li>
+          <li class="flex items-center gap-3">
+            <i data-lucide="check-circle" class="w-5 h-5 text-blue-200"></i>
+            <span class="text-sm text-white">Remote Access Setup</span>
+          </li>
+        </ul>
+
+        <a href="#contact" class="w-full block text-center py-3 rounded-lg font-semibold transition-colors bg-white text-blue-600 hover:bg-blue-50">
+          Get Started
+        </a>
+      </div>
+
+      <div class="bg-white border-2 border-gray-200 rounded-lg p-8">
+        <div class="text-center">
+          <h3 class="text-2xl font-bold mb-2 text-gray-900">Enterprise</h3>
+          <div class="mb-4">
+            <span class="text-4xl font-bold text-gray-900">$1,299</span>
+            <span class="text-sm text-gray-600">/month</span>
+          </div>
+          <p class="mb-6 text-gray-600">Comprehensive solutions for large organizations</p>
+        </div>
+
+        <ul class="space-y-3 mb-8">
+          <li class="flex items-center gap-3">
+            <i data-lucide="check-circle" class="w-5 h-5 text-green-500"></i>
+            <span class="text-sm text-gray-700">Everything in Professional</span>
+          </li>
+          <li class="flex items-center gap-3">
+            <i data-lucide="check-circle" class="w-5 h-5 text-green-500"></i>
+            <span class="text-sm text-gray-700">Custom IT Solutions</span>
+          </li>
+          <li class="flex items-center gap-3">
+            <i data-lucide="check-circle" class="w-5 h-5 text-green-500"></i>
+            <span class="text-sm text-gray-700">24/7 Monitoring</span>
+          </li>
+          <li class="flex items-center gap-3">
+            <i data-lucide="check-circle" class="w-5 h-5 text-green-500"></i>
+            <span class="text-sm text-gray-700">Dedicated Account Manager</span>
+          </li>
+          <li class="flex items-center gap-3">
+            <i data-lucide="check-circle" class="w-5 h-5 text-green-500"></i>
+            <span class="text-sm text-gray-700">Compliance Management</span>
+          </li>
+          <li class="flex items-center gap-3">
+            <i data-lucide="check-circle" class="w-5 h-5 text-green-500"></i>
+            <span class="text-sm text-gray-700">Disaster Recovery Planning</span>
+          </li>
+        </ul>
+
+        <a href="#contact" class="w-full block text-center py-3 rounded-lg font-semibold transition-colors bg-blue-600 text-white hover:bg-blue-700">
+          Get Started
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Service-Based Pricing Section -->
+<section id="service-pricing" class="py-20 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Service-Based Pricing</h2>
+      <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+        Detailed pricing for individual services. All prices are estimates and may vary based on project complexity.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-8">
+
+      <!-- Web Development -->
+      <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300">
+        <h3 class="text-2xl font-bold text-gray-900 mb-6">Web Development</h3>
+        <ul class="space-y-4">
+          <li class="flex justify-between border-b pb-2">
+            <span>Basic Website (5–10 pages)</span>
+            <span class="font-semibold text-blue-600">$2,500–$5,000</span>
+          </li>
+          <li class="flex justify-between border-b pb-2">
+            <span>E-commerce Website</span>
+            <span class="font-semibold text-blue-600">$5,000–$15,000</span>
+          </li>
+          <li class="flex justify-between border-b pb-2">
+            <span>Custom Web Application</span>
+            <span class="font-semibold text-blue-600">$10,000–$50,000</span>
+          </li>
+          <li class="flex justify-between">
+            <span>Landing Page</span>
+            <span class="font-semibold text-blue-600">$800–$2,000</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Mobile Development -->
+      <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300">
+        <h3 class="text-2xl font-bold text-gray-900 mb-6">Mobile Development</h3>
+        <ul class="space-y-4">
+          <li class="flex justify-between border-b pb-2">
+            <span>Simple Mobile App</span>
+            <span class="font-semibold text-blue-600">$8,000–$15,000</span>
+          </li>
+          <li class="flex justify-between border-b pb-2">
+            <span>Complex Mobile App</span>
+            <span class="font-semibold text-blue-600">$15,000–$50,000</span>
+          </li>
+          <li class="flex justify-between border-b pb-2">
+            <span>Cross-platform App</span>
+            <span class="font-semibold text-blue-600">$12,000–$35,000</span>
+          </li>
+          <li class="flex justify-between">
+            <span>App Maintenance (monthly)</span>
+            <span class="font-semibold text-blue-600">$500–$2,000</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Cloud Services -->
+      <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300">
+        <h3 class="text-2xl font-bold text-gray-900 mb-6">Cloud Services</h3>
+        <ul class="space-y-4">
+          <li class="flex justify-between border-b pb-2">
+            <span>Cloud Migration</span>
+            <span class="font-semibold text-blue-600">$3,000–$15,000</span>
+          </li>
+          <li class="flex justify-between border-b pb-2">
+            <span>Cloud Setup & Configuration</span>
+            <span class="font-semibold text-blue-600">$1,500–$8,000</span>
+          </li>
+          <li class="flex justify-between border-b pb-2">
+            <span>Monthly Cloud Management</span>
+            <span class="font-semibold text-blue-600">$800–$3,000</span>
+          </li>
+          <li class="flex justify-between">
+            <span>Disaster Recovery Setup</span>
+            <span class="font-semibold text-blue-600">$2,000–$10,000</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- DevOps & Infrastructure -->
+      <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300">
+        <h3 class="text-2xl font-bold text-gray-900 mb-6">DevOps & Infrastructure</h3>
+        <ul class="space-y-4">
+          <li class="flex justify-between border-b pb-2">
+            <span>CI/CD Pipeline Setup</span>
+            <span class="font-semibold text-blue-600">$2,000–$8,000</span>
+          </li>
+          <li class="flex justify-between border-b pb-2">
+            <span>Infrastructure Automation</span>
+            <span class="font-semibold text-blue-600">$3,000–$12,000</span>
+          </li>
+          <li class="flex justify-between border-b pb-2">
+            <span>Monitoring & Logging Setup</span>
+            <span class="font-semibold text-blue-600">$1,200–$5,000</span>
+          </li>
+          <li class="flex justify-between">
+            <span>Security Implementation</span>
+            <span class="font-semibold text-blue-600">$2,500–$10,000</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Our Portfolio</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Successful projects across various industries showcase our expertise and commitment to excellence
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                    <img src="https://images.pexels.com/photos/236380/pexels-photo-236380.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Healthcare Network Upgrade" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="px-3 py-1 bg-blue-100 text-blue-800 text-sm font-medium rounded-full">Healthcare</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Healthcare Network Upgrade</h3>
+                        <p class="text-gray-600">Implemented secure, HIPAA-compliant network infrastructure for a 200-bed hospital.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                    <img src="https://images.pexels.com/photos/159888/pexels-photo-159888.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Financial Services Cloud Migration" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="px-3 py-1 bg-blue-100 text-blue-800 text-sm font-medium rounded-full">Finance</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Financial Services Cloud Migration</h3>
+                        <p class="text-gray-600">Migrated critical banking systems to AWS with zero downtime and enhanced security.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                    <img src="https://images.pexels.com/photos/1108101/pexels-photo-1108101.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Manufacturing ERP Integration" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="px-3 py-1 bg-blue-100 text-blue-800 text-sm font-medium rounded-full">Manufacturing</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Manufacturing ERP Integration</h3>
+                        <p class="text-gray-600">Integrated cloud-based ERP system improving operational efficiency by 40%.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                    <img src="https://images.pexels.com/photos/256490/pexels-photo-256490.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Education Platform Development" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="px-3 py-1 bg-blue-100 text-blue-800 text-sm font-medium rounded-full">Education</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Education Platform Development</h3>
+                        <p class="text-gray-600">Built scalable e-learning platform serving 50,000+ students nationwide.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">What Our Clients Say</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Don't just take our word for it - hear from our satisfied clients
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 rounded-lg p-6">
+                    <div class="flex mb-4">
+                        <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                    </div>
+                    <p class="text-gray-700 mb-4 italic">"Cloud Solutions transformed our IT infrastructure. Their expertise and support are unmatched."</p>
+                    <div>
+                        <p class="font-semibold text-gray-900">Sarah Johnson</p>
+                        <p class="text-sm text-gray-600">TechStart Inc.</p>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 rounded-lg p-6">
+                    <div class="flex mb-4">
+                        <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                    </div>
+                    <p class="text-gray-700 mb-4 italic">"Outstanding service! They migrated our entire system with zero downtime. Highly recommended."</p>
+                    <div>
+                        <p class="font-semibold text-gray-900">Michael Chen</p>
+                        <p class="text-sm text-gray-600">Global Finance Corp</p>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 rounded-lg p-6">
+                    <div class="flex mb-4">
+                        <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                    </div>
+                    <p class="text-gray-700 mb-4 italic">"Professional, reliable, and always available when we need them. True partners in our success."</p>
+                    <div>
+                        <p class="font-semibold text-gray-900">Emily Rodriguez</p>
+                        <p class="text-sm text-gray-600">Healthcare Plus</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-blue-600 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Contact Information</h2>
+                <p class="text-xl text-blue-100 max-w-3xl mx-auto">
+                    Ready to transform your business with our IT solutions? Let's start the conversation.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-bold mb-6">Get In Touch</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-3">
+                            <i data-lucide="phone" class="w-6 h-6 text-blue-200"></i>
+                            <div>
+                                <p class="font-semibold">Phone</p>
+                                <p class="text-blue-100">+91-8755590208</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i data-lucide="mail" class="w-6 h-6 text-blue-200"></i>
+                            <div>
+                                <p class="font-semibold">Email</p>
+                                <p class="text-blue-100">cloud_solutions_@outlook.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i data-lucide="map-pin" class="w-6 h-6 text-blue-200"></i>
+                            <div>
+                                <p class="font-semibold">Address</p>
+                                <p class="text-blue-100">Plot No. 2775, Kanchi wali Gali<br>Idgah Colony, Meerut, UP</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i data-lucide="clock" class="w-6 h-6 text-blue-200"></i>
+                            <div>
+                                <p class="font-semibold">Business Hours</p>
+                                <p class="text-blue-100">Monday - Saturday: 9:00 AM - 6:00 PM<br>Sunday: Closed</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-2xl font-bold mb-6">Send Us a Message</h3>
+                    <form id="contact-form" class="space-y-4">
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="firstName" class="block text-sm font-medium mb-1">First Name</label>
+                                <input type="text" id="firstName" name="firstName" class="w-full px-3 py-2 bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/70 focus:outline-none focus:ring-2 focus:ring-white/50" placeholder="John" required>
+                            </div>
+                            <div>
+                                <label for="lastName" class="block text-sm font-medium mb-1">Last Name</label>
+                                <input type="text" id="lastName" name="lastName" class="w-full px-3 py-2 bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/70 focus:outline-none focus:ring-2 focus:ring-white/50" placeholder="Doe" required>
+                            </div>
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium mb-1">Email</label>
+                            <input type="email" id="email" name="email" class="w-full px-3 py-2 bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/70 focus:outline-none focus:ring-2 focus:ring-white/50" placeholder="john@example.com" required>
+                        </div>
+                        <div>
+                            <label for="company" class="block text-sm font-medium mb-1">Company</label>
+                            <input type="text" id="company" name="company" class="w-full px-3 py-2 bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/70 focus:outline-none focus:ring-2 focus:ring-white/50" placeholder="Your Company">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium mb-1">Message</label>
+                            <textarea id="message" name="message" rows="4" class="w-full px-3 py-2 bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/70 focus:outline-none focus:ring-2 focus:ring-white/50" placeholder="Tell us about your project..." required></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-white text-blue-600 py-3 rounded-lg font-semibold hover:bg-blue-50 transition-colors">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <i data-lucide="cloud" class="w-8 h-8 text-blue-400"></i>
+                        <span class="text-xl font-bold">Cloud Solutions</span>
+                    </div>
+                    <p class="text-gray-400">
+                        Your trusted partner for comprehensive IT solutions and cloud services.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Cloud Infrastructure</li>
+                        <li>Cybersecurity</li>
+                        <li>IT Support</li>
+                        <li>Data Management</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>About Us</li>
+                        <li>Our Team</li>
+                        <li>Careers</li>
+                        <li>Blog</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Support</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Help Center</li>
+                        <li>Contact Us</li>
+                        <li>Privacy Policy</li>
+                        <li>Terms of Service</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Cloud Solutions. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = mobileMenuBtn.querySelector('[data-lucide="menu"]');
+        const closeIcon = mobileMenuBtn.querySelector('[data-lucide="x"]');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            if (mobileMenu.classList.contains('hidden')) {
+                mobileMenuBtn.innerHTML = '<i data-lucide="menu" class="w-6 h-6"></i>';
+            } else {
+                mobileMenuBtn.innerHTML = '<i data-lucide="x" class="w-6 h-6"></i>';
+            }
+            lucide.createIcons();
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    mobileMenu.classList.add('hidden');
+                    mobileMenuBtn.innerHTML = '<i data-lucide="menu" class="w-6 h-6"></i>';
+                    lucide.createIcons();
+                }
+            });
+        });
+
+        // Active navigation highlighting
+        const sections = ['home', 'about', 'services', 'pricing', 'portfolio', 'contact'];
+        const navLinks = document.querySelectorAll('.nav-link');
+        const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+        function updateActiveNav() {
+            const scrollPosition = window.scrollY + 100;
+            
+            sections.forEach((section, index) => {
+                const element = document.getElementById(section);
+                if (element) {
+                    const offsetTop = element.offsetTop;
+                    const offsetBottom = offsetTop + element.offsetHeight;
+                    
+                    if (scrollPosition >= offsetTop && scrollPosition < offsetBottom) {
+                        // Update desktop nav
+                        navLinks.forEach(link => link.classList.remove('text-blue-600'));
+                        navLinks.forEach(link => link.classList.add('text-gray-700'));
+                        if (navLinks[index]) {
+                            navLinks[index].classList.remove('text-gray-700');
+                            navLinks[index].classList.add('text-blue-600');
+                        }
+                        
+                        // Update mobile nav
+                        mobileNavLinks.forEach(link => link.classList.remove('text-blue-600'));
+                        mobileNavLinks.forEach(link => link.classList.add('text-gray-700'));
+                        if (mobileNavLinks[index]) {
+                            mobileNavLinks[index].classList.remove('text-gray-700');
+                            mobileNavLinks[index].classList.add('text-blue-600');
+                        }
+                    }
+                }
+            });
+        }
+
+        window.addEventListener('scroll', updateActiveNav);
+        window.addEventListener('load', updateActiveNav);
+
+        // Contact form handling
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+            
+            // Simple form validation
+            if (!data.firstName || !data.lastName || !data.email || !data.message) {
+                alert('Please fill in all required fields.');
+                return;
+            }
+            
+            // Email validation
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(data.email)) {
+                alert('Please enter a valid email address.');
+                return;
+            }
+            
+            // Simulate form submission
+            alert('Thank you for your message! We will get back to you soon.');
+            this.reset();
+        });
+
+        // Add some interactive hover effects
+        document.querySelectorAll('.hover\\:shadow-lg').forEach(element => {
+            element.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-2px)';
+            });
+            
+            element.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+            });
+        });
+    </script>
+</body>
+</html>
